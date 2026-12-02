@@ -11,8 +11,9 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
     src = HERE / "entry.txt"
     dst = out_dir / "entry.txt"
-    text = src.read_text(encoding="utf-8")
-    dst.write_text(text if text.endswith("\n") else text + "\n", encoding="utf-8")
+    # Normalize: exactly one trailing newline, however entry.txt ends.
+    text = src.read_text(encoding="utf-8").rstrip("\r\n")
+    dst.write_text(text + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
