@@ -7,3 +7,5 @@
 One-line entry for make.fun's [Funniest One-Line Programmer Horoscope](https://make.fun/bounty/u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7) bounty ($2).
 
 The entry line is in `entry.txt`. `main.py` writes it to `/output/entry.txt`.
+
+The line is the entrant's own writing.
